@@ -1,4 +1,4 @@
-# DropBox Client (Unofficial)
+# DropBox Client (Discontinued)
 
 A lightweight, self-contained desktop GUI for Dropbox.
 
